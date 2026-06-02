@@ -1,0 +1,26 @@
+# 绝不提交 API key 和凭证文件
+*.env
+openai.env
+zhipu.env
+**/secrets*
+**/.env
+
+# 大模型文件（通过其他方式分发）
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+merged_model/
+output/
+
+# 训练数据（图片较大，不入 git）
+train_data/images/
+data/sample/images/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 日志
+*.log
